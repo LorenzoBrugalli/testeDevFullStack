@@ -1,0 +1,213 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+    color: #333;
+}
+
+.page{
+    max-width: 800px;
+    margin:20px auto;
+    padding: 0 16px;
+}
+
+.topbar h1{
+    margin-bottom: 16px;
+    font-size: 22px;
+    text-align: center;
+}
+
+.user-list{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.user-row{
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.avatar{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #e0e0e0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 12px;
+    font-size: 18px;
+}
+
+.info{
+    flex: 1;
+}
+
+.email{
+    font-size: 14px;
+    color: #666;
+}
+
+.name{
+    font-weight: bold;
+}
+
+.btn{
+    border: 1px solid #ccc;
+    background: #fff;
+    padding: 6px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.btn:hover{
+    background: #f0f0f0;
+}
+
+.dropdown{
+    position: absolute;
+    margin-top: 5px;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    z-index: 10;
+}
+
+.drop-item{
+    display: block;
+    padding: 6px 12px;
+    border: none;
+    background: none;
+    width: 100%;
+    text-align: left;
+    cursor: pointer;
+}
+
+.drop-item:hover{
+    background: #f5f5f5;
+}
+
+.drop-item.danger{
+    color: red;
+}
+.cpf{
+    font-size: 14px;
+}
+.senha {
+  font-size: 13px;
+  color: #555;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.toggle-pass {
+  font-size: 12px;
+  padding: 2px 6px;
+  border: 1px solid #ccc;
+  background: #fff;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.toggle-pass:hover {
+  background: #f0f0f0;
+}
+
+
+.btn.primary {
+   background: linear-gradient(80deg, #4d4c4c 0%, #000 100%);
+  color: #fff;
+  border: 1px solid #2563eb;
+}
+
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal {
+  background: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  width: 400px;
+  max-width: 90%;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+}
+
+.modal h2 {
+  margin-bottom: 12px;
+  font-size: 18px;
+}
+
+.form .field {
+  margin-bottom: 12px;
+  display: flex;
+  flex-direction: column;
+}
+
+.form .field label {
+  font-size: 14px;
+  margin-bottom: 4px;
+  color: #444;
+}
+
+.form .field input {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+.login-wrap {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+  background: url("./assets/fundocinza.jpg") no-repeat center center;
+  background-size: cover;
+}
+.login-card {
+  position: relative;
+  width: 360px;
+  max-width: 95%;
+  border-radius: 16px;
+  padding: 28px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background: linear-gradient(80deg, #ff7b00 0%, #ff9e42 100%);
+  color: #fff
+}
+
+.login card
+
+.login-card input{
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid white;
+    background: transparent;
+    color: white;
+
+}
+
+.login-card input::placeholder{
+    color: white;
+}

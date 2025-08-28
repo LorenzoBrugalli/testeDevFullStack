@@ -1,0 +1,20 @@
+:root{--bg:#f5f7fa;--card:#fff;--text:#1f2937;--muted:#6b7280;--border:#e5e7eb;--shadow:0 1px 2px rgba(0,0,0,.06)}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial;background:var(--bg);color:var(--text)}
+.page{max-width:900px;margin:24px auto;padding:0 16px}
+.topbar{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
+.topbar h1{margin:0;font-size:22px}
+.user-list{display:flex;flex-direction:column;gap:12px}
+.user-row{display:flex;align-items:center;gap:16px;background:var(--card);border:1px solid var(--border);border-radius:12px;padding:12px 14px;box-shadow:var(--shadow);position:relative}
+.avatar{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:#f0f2f5;font-size:20px;color:#9aa0a6;flex:0 0 40px}
+.info{flex:1;min-width:0}
+.email{font-size:14px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.name{font-weight:600;margin-top:2px}
+.actions{position:relative}
+.btn{border:1px solid var(--border);background:#fff;padding:8px 12px;border-radius:10px;cursor:pointer}
+.btn:hover{filter:brightness(.98)}
+.dropdown{position:absolute;right:0;top:42px;background:#fff;border:1px solid var(--border);border-radius:10px;padding:6px;box-shadow:0 8px 24px rgba(0,0,0,.08);z-index:10;min-width:140px}
+.drop-item{width:100%;text-align:left;background:none;border:none;padding:8px 10px;border-radius:8px;cursor:pointer}
+.drop-item:hover{background:#f3f4f6}
+.drop-item.danger:hover{background:#fee2e2}
+@media (max-width:560px){.email{font-size:13px}.name{font-size:14px}}

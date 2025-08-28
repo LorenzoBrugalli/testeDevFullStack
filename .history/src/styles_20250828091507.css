@@ -1,0 +1,82 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+    color: #333;
+}
+
+.page{
+    max-width: 800px;
+    margin:20px auto;
+    padding: 0 16px;
+}
+
+.topbar h1{
+    margin-bottom: 16px;
+    font-size: 22px;
+    text-align: center;
+}
+
+.user-list{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.user-row{
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.avatar{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #e0e0e0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 12px;
+    font-size: 18px;
+}
+
+.info{
+    flex: 1;
+}
+
+.email{
+    font-size: 14px;
+    color: #666;
+}
+
+.name{
+    font-weight: bold;
+}
+
+.btn{
+    border: 1px solid #ccc;
+    background: #fff;
+    padding: 6px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.btn:hover{
+    background: #f0f0f0;
+}
+
+.dropdown{
+    position: absolute;
+    margin-top: 5px;
+    background: ;
+}

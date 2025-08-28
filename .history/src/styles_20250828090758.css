@@ -1,0 +1,21 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+    color: #333;
+}
+
+.page{
+    max-width: 800px;
+    margin:20px auto;
+    padding: 0 16px;
+}
+
+.topbar h1{
+    
+}

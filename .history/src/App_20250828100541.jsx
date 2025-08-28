@@ -1,0 +1,45 @@
+import "./styles.css";
+import UserList from "./components/UserList";
+import { useState } from "react";
+import UserFormModal from "./components/UserFormModal";
+
+export default function App(){
+const [usuarios, setUsuarios] = useState([
+  { id: "1", email: "miguel@senacrs.com.br", nome: "Miguel", cpf:"123.456.789-00", senha: "1234" },
+  { id: "2", email: "carine@senacrs.com.br", nome: "Carine", cpf:"111.111.111-11", senha: "1234" },
+  { id: "3", email: "gian@senacrs.com.br", nome: "Gian", cpf:"222.222.222-22", senha: "1234" },
+]);
+
+const[showModal, setShowModal] = useState(false);
+const[editing, setEditing] = useState(null);
+
+function openAdd(){
+  setEditing(null);
+  setShowModal(true);
+}
+function openEdit(user){
+  setEditing(user);
+  setShowModal(true);
+}
+
+
+
+function addUser(novo){
+  setUsuarios([...usuarios, {id: Date.now().toString(), ...novo}]);
+  setShowModal(false);
+}
+
+return(
+  <div className="page">
+    <header className="topbar">
+      <h1>Usuários</h1>
+      <button className="btn primary" onClick={() =>setShowModal(true)}>
+        + Adicionar
+      </button>
+    </header>
+
+    <UserList users={usuarios}/>
+    {showModal && <UserFormModal onClose={() => setShowModal(false)} onSave={addUser} />}
+  </div>
+);
+}

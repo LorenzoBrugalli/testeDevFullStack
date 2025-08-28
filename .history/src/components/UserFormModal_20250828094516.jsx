@@ -1,0 +1,27 @@
+import { useState } from "react";
+
+export default function UserFormModal({ onClose, onSave}){
+    const [nome, setNome] = useState("");
+    const [email, setEmail] = useState("");
+    const [cpf, setCPF] = useState("");
+    const [senha, setSenha] = useState("");
+
+    function handleSubmit(e) {
+    e.preventDefault();
+    if (!nome || !email || !cpf || !senha) {
+      alert("Preencha todos os campos!");
+      return;
+    }
+    onSave({ nome, email, cpf, senha });
+  }
+
+  return(
+    <div className="modal-overlay">
+        <div className="modal">
+            <h2>Novo Usuário</h2>
+            <form onSubmit={}></form>
+        </div>
+    </div>
+  )
+
+}

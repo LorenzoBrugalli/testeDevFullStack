@@ -1,0 +1,9 @@
+import { useState } from "react";
+
+export default function UserRow({ user}){
+    const [open, setOpen] = useState(false);
+
+    return(
+        
+    )
+}

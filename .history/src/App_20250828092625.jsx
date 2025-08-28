@@ -1,0 +1,19 @@
+import "./styles.css";
+import UserList from "./components/UserList";
+
+const MOCK =[
+  { id: "1", email: "miguel@senacrs.com.br", nome: "Miguel", cpf:"123.456.789-00", senha: "1234" },
+  { id: "2", email: "carine@senacrs.com.br", nome: "Carine", cpf:"111.111.111-11", senha: "1234" },
+  { id: "3", email: "gian@senacrs.com.br", nome: "Gian", cpf:"123.456.789-00", senha: "1234" },
+];
+
+export default function App(){
+  return(
+    <div className="page">
+      <header className="topbar">
+        <h1>Usuários</h1>
+      </header>
+      <UserList users={MOCK} />
+    </div>
+  );
+}

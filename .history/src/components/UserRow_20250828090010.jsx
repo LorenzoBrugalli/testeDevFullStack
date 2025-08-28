@@ -1,0 +1,25 @@
+import { useState } from "react";
+
+export default function UserRow({ user}){
+    const [open, setOpen] = useState(false);
+
+    return(
+        <div className="user-row">
+            <div className="avatar" aria-hidden>👤</div>
+
+            <div className="info">
+                <div className="email">{user.email}</div>
+                <div className="name">{user.nome}</div>
+            </div>
+
+            <div className="actions">
+                <button className="btn" onClick={() => setOpen(v => !v)}>Ações ▾</button>
+                {open && (
+                    <div className="dropdown" onMouseLeave={() => setOpen(false)}>
+                        <button className="drop-item">Visualizar</button>
+                        <button className="drop-item">Visualizar</button>
+                )}    
+            </div>
+        </div>
+    )
+}
